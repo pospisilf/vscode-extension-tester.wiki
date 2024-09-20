@@ -1,4 +1,4 @@
-![extensionEditorView](./images/ExtensionEditorView.png)
+<img width="1512" alt="ExtensionEditorView" src="https://github.com/user-attachments/assets/df5a4809-7fa6-4417-9024-a9a35b8257e4">
 
 #### Lookup
 
